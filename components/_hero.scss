@@ -1,0 +1,38 @@
+@import "./mixins";
+.data {
+  align-self: center;
+  @include grid-style;
+  gap: 1rem;
+}
+
+.hero {
+  &__title {
+    font-size: var(--font-size-42);
+    font-weight: var(--font-weight-Bold);
+  }
+
+  &__links {
+    margin-top: 2rem;
+    display: flex;
+    gap: 2rem;
+    font-weight: var(--font-weight-Medium);
+  }
+}
+
+.link {
+  transition: calc(var(--timing-animation) + 0.3s);
+
+  &:hover,
+  &:active {
+    background-color: var(--color-very-dark-blue);
+  }
+}
+
+.edge-link {
+  background-color: var(--button-off-white-bg);
+  color: var(--color-very-dark-blue);
+
+  &:hover {
+    background-color: var(--button-hover-white-bg);
+  }
+}

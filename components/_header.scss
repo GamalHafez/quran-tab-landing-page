@@ -1,0 +1,44 @@
+.header,
+.header__navigation,
+.header__navigation-list {
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  position: sticky;
+  top: 2rem;
+  justify-content: center;
+  z-index: 1;
+
+  &::before {
+    content: "";
+    position: absolute;
+    background-color: #fff;
+    min-width: 100vw;
+    min-height: calc(100% + 4rem);
+    z-index: -1;
+  }
+
+  &__navigation {
+    margin-inline-start: auto;
+
+    &-link {
+      &:link,
+      &:visited {
+        font-size: var(--font-size-16);
+        color: var(--footer-bg);
+        transition: var(--timing-animation);
+      }
+
+      &:hover,
+      &:active {
+        color: var(--links-hover-color);
+      }
+    }
+  }
+
+  &__navigation-list {
+    gap: 2rem;
+  }
+}

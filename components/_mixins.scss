@@ -1,0 +1,6 @@
+@mixin grid-style($columns: 1) {
+  display: grid;
+  grid-template-columns: repeat($columns, 1fr);
+  row-gap: var(--default-row-padding);
+  column-gap: var(--default-column-padding);
+}

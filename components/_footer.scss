@@ -1,0 +1,26 @@
+.footer {
+  padding-block: 2rem;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--button-off-white-bg);
+
+  &::before {
+    position: absolute;
+    content: "";
+    background-color: var(--color-very-dark-blue);
+    width: 100vw;
+    height: 100%;
+    z-index: -1;
+  }
+
+  &__link {
+    margin-inline-end: auto;
+    font-size: var(--font-size-14);
+  }
+
+  &__text {
+    font-size: var(--font-size-14);
+  }
+}

@@ -1,0 +1,73 @@
+@import "./mixins";
+
+.download {
+  @include grid-style;
+  gap: 1rem;
+  justify-items: center;
+
+  &__description {
+    max-width: 50rem;
+    text-align: center;
+  }
+
+  &__list {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-block-start: var(--default-column-padding);
+    gap: 2rem;
+
+    &-box {
+      overflow: hidden;
+      height: 26rem;
+      width: 25rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      box-shadow: 0 0.4rem 0.8rem 0.2rem rgba(0, 0, 0, 0.1);
+      padding: var(--default-column-padding) 2rem 2rem;
+      border-radius: var(--default-radius);
+    }
+  }
+
+  &__logo {
+    width: 6rem;
+    max-width: 100%;
+  }
+
+  &__heading {
+    font-size: var(--font-size-18);
+    margin-block-start: 1rem;
+  }
+
+  &__link {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    font-weight: var(--font-weight-Medium);
+    align-self: stretch;
+    margin-block-start: auto;
+
+    &::after {
+      content: "";
+      background-image: url(./images/bg-dots.svg);
+      position: absolute;
+      height: 0.3rem;
+      top: -2.6rem;
+      left: -2rem;
+      right: -2rem;
+      background-size: contain;
+      background-repeat: repeat-x;
+    }
+
+    &--firefox {
+      background-color: var(--button-gray-bg);
+      cursor: not-allowed;
+
+      &:hover {
+        background-color: var(--button-gray-bg); // keeps the disabled look
+      }
+    }
+  }
+}
